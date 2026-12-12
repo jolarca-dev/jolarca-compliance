@@ -6,6 +6,15 @@ policy change, register mutation, and evidence finalization must appear here.
 
 ## [Unreleased]
 
+### Fixed
+
+- retention: restore test fixtures truncated in a201437. `records_prod.json`
+  dropped AI-OLD/LOC-OLD/SUP-2020/ACC-2020-LT and never added CONSENT-OLD;
+  `records_warehouse.json` fell to 1 record with no seeded raw PII. Restored the
+  e0bc3c0 fixture set and added the CONSENT-RECENT + CONSENT-OLD records the
+  RC-CONSENT (ROPA-007) tests require. Suite green 20/20. Unblocks the
+  required retention-tests gate (was red on main since a201437).
+
 ### Changed
 
 - compliance: STEP 26 regulatory baseline corrections (`STEP26_CORRECTIONS.md`):
