@@ -26,6 +26,8 @@ policy change, register mutation, and evidence finalization must appear here.
 
 ### Added
 
+- compliance: RSK-016 added to the risk register (workstation multi-controller dev co-residency) with treatment plan risk-register/treatment-plans/RA-2026-016-workstation-multi-controller-co-residency.md; mirrors jol-infrastructure#185 acceptance (dev/test only, revert triggers, 2027-03-13 expiry).
+
 - audits: detailed internal audit program plan (`audits/audit-plan-2026.md`).
 - audits: internal self-audit report 2026-08-15 (findings F-01–F-06,
   all fixed and verified).

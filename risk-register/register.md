@@ -19,6 +19,7 @@ Reviewed at every gate and quarterly. See `README.md` for scoring model.
 | RSK-011 | Security | LLM provider data leak (PII in prompts) | Medium | High | High | PII guardrail (fail-closed); no content stored; self-hosted preferred | AI Team | Active |
 | RSK-012 | Availability | Backup failure (BorgBackup) | Low | High | High | Staleness alert (25h); weekly restore drill; offsite copy | Infra | Active |
 | RSK-013 | Compliance | Cross-border data transfer (OpenAI/Anthropic) | Medium | Medium | Medium | SCCs + TIA; EU provider preferred; PII filtered before egress | DPO | Active |
+| RSK-016 | Compliance | Multi-controller dev workloads (JOL / JolArca / ViaVitae) co-resident as Docker containers on the sole-owner operator workstation; shared root of trust, no inter-controller L2/VLAN segregation. Dev/test data only. | Low | High | 8 (Medium) | Loopback-only port publish (127.0.0.1) + per-tenant compose bridge networks, nothing bound to the LAN. Accepted dev/test-only; revert on first real personal / payment / KYC data, any second person, or 2027-03-13; relocate to prox01 / hv03 VLAN-50 per-tenant. | JourneyOfLife (operator, sole CISO/Infra) | Accepted (review 2027-03-13) |
 
 ## Risk Scoring Model
 
@@ -32,3 +33,4 @@ Reviewed at every gate and quarterly. See `README.md` for scoring model.
 | Date | Reviewer | Changes |
 |------|----------|---------|
 | 2026-09-02 | Compliance Team | Initial register populated (13 risks) |
+| 2026-12-13 | JourneyOfLife (agent, op-authorized) | Added RSK-016 (workstation multi-controller dev co-residency) mirroring jol-infrastructure#185 acceptance; treatment plan RA-2026-016 |
