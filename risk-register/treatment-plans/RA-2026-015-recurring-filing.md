@@ -8,9 +8,11 @@
   estimate pending owner confirmation.
 
 ## Actions
+
 1. Maintain the OBL calendar of recurring obligations with owners.
 2. Automate monthly exports (e.g. i.SAF FR0600) with calendar reminders.
 3. Quarterly review against the register.
 
 ## Source
+
 STEP26_CORRECTIONS.md; related RSK-010 (i.SAF filing late).
