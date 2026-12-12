@@ -15,7 +15,6 @@ policy change, register mutation, and evidence finalization must appear here.
   RC-CONSENT (ROPA-007) tests require. Suite green 20/20. Unblocks the
   required retention-tests gate (was red on main since a201437).
 
-
 ### Changed
 
 - compliance: STEP 26 regulatory baseline corrections (`STEP26_CORRECTIONS.md`):
