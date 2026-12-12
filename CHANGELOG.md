@@ -6,6 +6,10 @@ policy change, register mutation, and evidence finalization must appear here.
 
 ## [Unreleased]
 
+### Added
+
+- governance: reconciled register-vs-audit drift - added RSK-014 (refund PSP-execution gap) and RSK-015 (missed/late recurring filing) as register rows with treatment plans RA-2026-014/RA-2026-015; previously only referenced in CHANGELOG/STEP26/G3 audits. Severities are reconciled estimates pending owner confirmation.
+
 ### Fixed
 
 - retention: restore test fixtures truncated in a201437. `records_prod.json`
