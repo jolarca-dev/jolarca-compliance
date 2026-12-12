@@ -6,10 +6,10 @@
       "country": "LT",
       "anchor_date": "2015-06-30",
       "fields": {
-        "customer_name": "anon$fee3461c9a7f11cea08fd2c8a9b96fa9",
-        "email": "anon$cdf10ea66af2c8b59f5fdf49dd06b3b3",
-        "national_id": "anon$f2341b1de846837dc3758b8d3380e657",
-        "iban": "anon$196bcb4bbf64d7d9dcae45064352c32f",
+        "customer_name": "Aiste Sintetine",
+        "email": "aiste@example.test",
+        "national_id": "SYN-1234560",
+        "iban": "LT00SYNTHETIC0001",
         "amount": "120.00",
         "currency": "EUR",
         "vat_rate": "21",
@@ -82,6 +82,18 @@
       }
     },
     {
+      "id": "ACC-2020-LT",
+      "class": "RC-ACCOUNT",
+      "country": "LT",
+      "anchor_date": "2020-06-01",
+      "fields": {
+        "name": "Frida Sintetine",
+        "email": "frida@example.test",
+        "password_hash": "pbkdf2$synthetic$0000",
+        "phone": "+370 000 00001"
+      }
+    },
+    {
       "id": "ACC-2020-LV",
       "class": "RC-ACCOUNT",
       "country": "LV",
@@ -106,14 +118,45 @@
       }
     },
     {
+      "id": "AI-OLD",
+      "class": "RC-AI",
+      "country": "ALL",
+      "anchor_date": "2026-06-01",
+      "fields": {
+        "prompt_text": "synthetic prompt",
+        "output_text": "synthetic output"
+      }
+    },
+    {
+      "id": "LOC-OLD",
+      "class": "RC-LOCATION",
+      "country": "ALL",
+      "anchor_date": "2026-01-01",
+      "fields": {
+        "lat": "54.687",
+        "lon": "25.280",
+        "user_id": "SYN-U-1"
+      }
+    },
+    {
+      "id": "SUP-2020",
+      "class": "RC-SUPPORT",
+      "country": "ALL",
+      "anchor_date": "2020-01-01",
+      "fields": {
+        "requester_name": "Hana Sintetika",
+        "email": "hana@example.test",
+        "case_body": "synthetic case text"
+      }
+    },
+    {
       "id": "LOG-2019",
       "class": "RC-LOGS",
       "country": "ALL",
       "anchor_date": "2019-01-01",
       "fields": {
-        "actor_id": "__ERASED__",
-        "event": "login",
-        "__archived__": "2026-08-17"
+        "actor_id": "SYN-ACTOR-7",
+        "event": "login"
       }
     },
     {
@@ -135,10 +178,10 @@
       "country": "LT",
       "anchor_date": "2018-01-01",
       "fields": {
-        "seller_name": "anon$1fed376488d2e28942cfb395862f6841",
-        "national_id": "anon$a0350162d7fc30a348cd803b474aa1fb",
-        "document_no": "anon$842d39e97bd09d38773e1025572308bd",
-        "iban": "anon$73a7c0fdc15639239baad56f36192ae8",
+        "seller_name": "Iras Sintetinis",
+        "national_id": "SYN-3333330",
+        "document_no": "SYNDOC-77",
+        "iban": "LT00SYNTHETIC0006",
         "offboarding_date": "2018-01-01",
         "kyc_outcome": "passed"
       }
@@ -164,6 +207,19 @@
         "consent_version_id": "CT-ai-v1",
         "consent_version": "v1",
         "withdrawn_at": null
+      }
+    },
+    {
+      "id": "CONSENT-OLD",
+      "class": "RC-CONSENT",
+      "country": "ALL",
+      "anchor_date": "2020-06-01",
+      "fields": {
+        "user_id": "SYN-U-CONSENT-1",
+        "purpose_tag": "CT-ai-v1",
+        "consent_version_id": "CT-ai-v1",
+        "consent_version": "v1",
+        "withdrawn_at": "2020-06-01"
       }
     }
   ]
