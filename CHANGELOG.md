@@ -6,6 +6,19 @@ policy change, register mutation, and evidence finalization must appear here.
 
 ## [Unreleased]
 
+### Added
+
+- governance: reconciled register-vs-audit drift - added RSK-014 (refund PSP-execution gap) and RSK-015 (missed/late recurring filing) as register rows with treatment plans RA-2026-014/RA-2026-015; previously only referenced in CHANGELOG/STEP26/G3 audits. Severities are reconciled estimates pending owner confirmation.
+
+### Fixed
+
+- retention: restore test fixtures truncated in a201437. `records_prod.json`
+  dropped AI-OLD/LOC-OLD/SUP-2020/ACC-2020-LT and never added CONSENT-OLD;
+  `records_warehouse.json` fell to 1 record with no seeded raw PII. Restored the
+  e0bc3c0 fixture set and added the CONSENT-RECENT + CONSENT-OLD records the
+  RC-CONSENT (ROPA-007) tests require. Suite green 20/20. Unblocks the
+  required retention-tests gate (was red on main since a201437).
+
 ### Changed
 
 - compliance: STEP 26 regulatory baseline corrections (`STEP26_CORRECTIONS.md`):
@@ -16,6 +29,8 @@ policy change, register mutation, and evidence finalization must appear here.
   self-authored TIA restated everywhere; RSK-002 annotated, RSK-015 added.
 
 ### Added
+
+- compliance: RSK-016 added to the risk register (workstation multi-controller dev co-residency) with treatment plan risk-register/treatment-plans/RA-2026-016-workstation-multi-controller-co-residency.md; mirrors jol-infrastructure#185 acceptance (dev/test only, revert triggers, 2027-03-13 expiry).
 
 - audits: detailed internal audit program plan (`audits/audit-plan-2026.md`).
 - audits: internal self-audit report 2026-08-15 (findings F-01–F-06,
