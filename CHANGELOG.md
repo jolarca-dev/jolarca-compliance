@@ -9,6 +9,7 @@ policy change, register mutation, and evidence finalization must appear here.
 ### Added
 
 - governance: reconciled register-vs-audit drift - added RSK-014 (refund PSP-execution gap) and RSK-015 (missed/late recurring filing) as register rows with treatment plans RA-2026-014/RA-2026-015; previously only referenced in CHANGELOG/STEP26/G3 audits. Severities are reconciled estimates pending owner confirmation.
+- governance: registered RSK-017 - JolArca AI trio proposed for co-residency on church hypervisor hv02 (VLAN-41 carve-out applied, jol-infrastructure #260); treatment plan RA-2026-017; PROPOSED, owner signature + expiry pending. Score 10 (Medium) is an agent estimate for owner confirmation.
 
 ### Fixed
 
